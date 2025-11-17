@@ -22,15 +22,10 @@ builder.Services.AddHostedService<RoomCleanupService>();
 builder.Services.AddSignalR();
 
 
-
 var app = builder.Build();
 
-
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();            // Swagger JSON endpoint’i
-    app.UseSwaggerUI();          // Swagger UI (tarayıcıda açılır)
-}
+app.UseSwagger();            // Swagger JSON endpoint’i
+app.UseSwaggerUI();          // Swagger UI (tarayıcıda açılır)
 
 app.MapRoundEndpoints();
 app.MapRoomEndpoints();
