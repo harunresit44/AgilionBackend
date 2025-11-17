@@ -29,6 +29,8 @@ app.UseSwaggerUI();          // Swagger UI (tarayıcıda açılır)
 
 app.MapRoundEndpoints();
 app.MapRoomEndpoints();
+
+
 app.MapParticipantEndpoints();
 app.MapHub<RoomHub>("/hubs/room"); // ✅ Hub route
 
