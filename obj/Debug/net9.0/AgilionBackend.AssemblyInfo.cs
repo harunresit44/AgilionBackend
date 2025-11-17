@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AgilionBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae5a63d6ccfd289b1deebe2a259c03ddc3896139")]
 [assembly: System.Reflection.AssemblyProductAttribute("AgilionBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AgilionBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

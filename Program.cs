@@ -30,6 +30,7 @@ app.UseSwaggerUI();          // Swagger UI (tarayıcıda açılır)
 app.MapRoundEndpoints();
 app.MapRoomEndpoints();
 
+//deneme text
 
 app.MapParticipantEndpoints();
 app.MapHub<RoomHub>("/hubs/room"); // ✅ Hub route
